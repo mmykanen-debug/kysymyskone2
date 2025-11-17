@@ -1,0 +1,36 @@
+{
+  "questions": {
+    "all": [
+      "Mikä tekee sinut onnelliseksi?",
+      "Mitä opit eilen?",
+      "Miten tunnistat deepfake-videon?",
+      "Kuka omistaa tekoälyn luoman taiteen?",
+      "Miten tekoäly vaikuttaa yksityisyyteesi?",
+      "Korvaako tekoäly työpaikkasi?"
+    ],
+    "basic": [
+      "Mikä on tekoäly?",
+      "Mitä on koneoppiminen?",
+      "Mitä eroa on vahvalla ja heikolla tekoälyllä?"
+    ],
+    "deepfake": [
+      "Miten tunnistat deepfake-videon?",
+      "Mitä vaaroja liittyy valeuutisiin?",
+      "Miten deepfake-teknologiaa voidaan käyttää hyvään?"
+    ],
+    "copyright": [
+      "Kuka omistaa tekoälyn luoman taiteen?",
+      "Saako tekoälyä kouluttaa tekijänoikeudella suojatulla materiaalilla?"
+    ],
+    "privacy": [
+      "Miten tekoäly vaikuttaa yksityisyyteesi?",
+      "Mitä dataa sinusta kerätään ja mihin sitä käytetään?",
+      "Mikä on GDPR?"
+    ],
+    "future": [
+      "Korvaako tekoäly työpaikkasi?",
+      "Missä ammateissa tekoälyä hyödynnetään 10 vuoden kuluttua?",
+      "Mikä on suurin tekoälyyn liittyvä uhka tai mahdollisuus?"
+    ]
+  }
+}
